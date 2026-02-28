@@ -1,0 +1,21 @@
+{
+  "name": "javascriptsorting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "linkedlist.js",
+  "scripts": {
+    "test": "node --test test//**/*.test.js",
+    "fifoqueue": "node ./fifoqueue/fifoqueuexample.js",
+    "linkedlist": "node ./linkedlist/linkedlistexample.js",
+    "hashtable": "node ./hashtable/hashtableexample.js",
+    "binarysearchtree": "node ./binarysearchtree/binarysearchtreeexample.js",
+    "stack": "node ./stack/stackexample.js",
+    "graph": "node ./graph/graphexample.js",
+    "quicksort": "node ./quicksort/quicksortexample.js",
+    "bubblesort": "node ./bubblesort/bubblesortexample.js"
+
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
