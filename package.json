@@ -11,6 +11,7 @@
     "binarysearchtree": "node ./binarysearchtree/binarysearchtreeexample.js",
     "stack": "node ./stack/stackexample.js",
     "graph": "node ./graph/graphexample.js",
+    "graph2": "node ./graph/graphexample2.js",
     "quicksort": "node ./quicksort/quicksortexample.js",
     "bubblesort": "node ./bubblesort/bubblesortexample.js"
 
